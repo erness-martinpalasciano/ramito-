@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Ramito 🌷</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="stage">
+ <div id="garden" class="L"><div class="sun"></div><div class="cl c1"></div><div class="cl c2"></div><div class="cl c3"></div><div class="hill h1"></div><div class="hill h2"></div><div class="grass"></div><div id="deco" class="L"></div></div>
+ <div id="shelfScene" class="L"><div class="plank a"></div><div class="br a" style="left:14cqw"></div><div class="br a" style="left:80cqw;transform:scaleX(-1)"></div>
+  <div class="bk a" style="left:7cqw;top:116cqw;height:14cqw;background:#d45d5d"></div><div class="bk a" style="left:12cqw;top:113cqw;height:17cqw;background:#4f86c6"></div><div class="bk a" style="left:17cqw;top:118cqw;height:12cqw;background:#e3b84a"></div></div>
+ <div id="dim" class="L"></div>
+ <div id="storm" class="L"><div class="dk a" style="left:-10cqw;top:-6cqw;width:60cqw"></div><div class="dk a" style="left:35cqw;top:-2cqw;width:70cqw;transition-delay:.4s"></div><div class="dk a" style="left:15cqw;top:10cqw;width:55cqw;transition-delay:.8s"></div></div>
+
+  <!-- mapache de frente (primer plano) -->
+ <div id="rac" class="a" style="width:72cqw;left:14cqw;bottom:38cqw"><div id="shadow"></div>
+  <div id="spr"><img id="body" src="assets/images/mapache/sentado.png" alt="">
+   <div id="head"><img src="assets/images/mapache/sentado.png" alt="">
+    <svg id="face" viewBox="0 0 324 324">
+     <g class="gh"><circle cx="149" cy="121" r="18" fill="#111"/><circle cx="203" cy="113" r="18" fill="#111"/>
+      <path d="M138 126q11-17 22 0M192 118q11-17 22 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="118" cy="150" rx="11" ry="6" fill="#ff8fa3" opacity=".75"/><ellipse cx="238" cy="138" rx="11" ry="6" fill="#ff8fa3" opacity=".75"/>
+      <ellipse cx="180" cy="145" rx="16" ry="8" fill="#fff"/><path d="M167 140q13 24 26 0z" fill="#4a1520"/><path d="M173 149q7 6 14 0q-2-5-7-5t-7 5z" fill="#ff7b93"/></g>
+     <g class="gs"><ellipse cx="180" cy="145" rx="16" ry="8" fill="#fff"/><path d="M166 153q14-14 28 0" stroke="#222" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <path d="M128 112l32-11M226 102l-32-11" stroke="#333" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="149" cy="121" r="6" fill="#fff" opacity=".9"/><circle cx="203" cy="113" r="6" fill="#fff" opacity=".9"/>
+      <ellipse class="tear" cx="138" cy="138" rx="5" ry="8" fill="#6ec6ff"/><ellipse class="tear" cx="160" cy="138" rx="4" ry="7" fill="#8fd4ff" style="animation-delay:.3s"/>
+      <ellipse class="tear" cx="196" cy="124" rx="5" ry="8" fill="#6ec6ff" style="animation-delay:.15s"/><ellipse class="tear" cx="216" cy="124" rx="4" ry="7" fill="#8fd4ff" style="animation-delay:.45s"/></g>
+    </svg></div></div></div>
+
+ <div id="bq" class="a"><img src="assets/images/flores/ramo.png" alt=""><i class="paw p1"></i><i class="paw p2"></i></div>
+ <div id="dlg" class="a"><div id="bub">Para vos mi amor, perdón por no haberte llevado un ramito al acto... te amo mucho</div><div id="btns"><button id="ok">ACEPTAR</button><button id="no">RECHAZAR</button></div></div>
+ <div id="hint" class="a">Tocá la pantalla para comenzar<i></i></div>
+ <div id="pick" class="pill a" style="top:52cqw"><b>Elegí uno</b></div>
+ <div id="tapq" class="pill a" style="top:88cqw"><b>Tocá el ramo</b></div>
+ <button id="custom" class="a" title="Personalizar florero" aria-label="Personalizar florero"><svg viewBox="0 0 60 100"><path d="M20 4h20v14c0 8 14 14 14 40 0 26-10 38-24 38S6 84 6 58c0-26 14-32 14-40z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3.5" stroke-dasharray="7 6" stroke-linecap="round"/><path d="M30 44v22M19 55h22" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></button>
+ <button id="cpill" class="a">🎨 Personalizar</button>
+ <div id="panel" class="a"><div id="sheet"><div id="prevbox"></div>
+  <div id="tabs"><button data-t="base">Florero</button><button data-t="col">Colores</button><button data-t="pat">Diseños</button><button data-t="txt">Frases</button></div>
+  <div id="opts"></div><div id="txtin"><input id="own" maxlength="18" placeholder="Escribí tu frase"></div>
+  <button id="done">LISTO</button></div></div>
+ <div id="rain" class="L"></div><div id="flash" class="L"></div>
+ <button id="snd" class="a" aria-label="Sonido">🔊</button>
+ <button id="again" class="a">Volver a jugar</button>
+</div>
+<script src="js/script.js"></script>
+</body></html>
